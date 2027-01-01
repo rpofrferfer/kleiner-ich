@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "kleinerich",
+  "version": "1.0.0",
+  "name": "Kleiner Ich",
+  "description": "Per Tastendruck ist dein eigener Koerper 15% kleiner. Nur du siehst es.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.kleinerich.KleinerIch"] },
+  "mixins": ["kleinerich.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
